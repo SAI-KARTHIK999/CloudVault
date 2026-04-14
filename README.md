@@ -112,5 +112,3 @@ Non-Blocking I/O: Using streams instead of fs.readFile means you can upload a **
 Event-Driven Consistency: Using **SQS** means your local cache is never *stale* (outdated).
 
 Infrastructure as Code: The entire environment (Database, Cache, App) spins up with one command: docker-compose up.
-
-👨‍💻 Author S Vinay
